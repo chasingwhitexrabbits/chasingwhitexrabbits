@@ -10,8 +10,8 @@ ${\space}$
 <table align="center">
   <tr>
     <td align="center" colspan="3">
-   ${\color{#461e1e} \space }$    ${\color{#85674f} (//✚ \space . \space \space < )}$    
-      <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=ᨳ𝖑𝔦𝔢𝔰&color=461e1e&style=flat" alt="profile views" />
+   ${\color{#461e1e} \space }$    ${\color{#85674f} ᨳ(//✚ \space . \space \space < )}$    
+      <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𝖑𝔦𝔢𝔰&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
   <tr>
