@@ -10,7 +10,7 @@ ${\space}$
 <table align="center">
   <tr>
     <td align="center" colspan="3">
-      ### ${\color{#25305b} ᨳ(✚)ഒ \space 𝖎𝖘}$
+      ### ${\color{#85674f} ᨳ(✚)ഒ \space}$
       <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𝔩𝔦𝔢𝔰&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
