@@ -4,8 +4,6 @@
 <img width="50" height="30" alt="bonesflipped" src="https://github.com/user-attachments/assets/61a0b7f1-47b0-469d-8323-1bcaeb87942b" />
 <img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
 
-${\space}$
-
 <table align="center">
   <tr>
     <td align="center">
@@ -39,7 +37,6 @@ ${\space}$
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ໒꒱}$</td>
   </tr>
 </table>
-
 
 
 <img width="50" height="30" alt="bonesflipped" src="https://github.com/user-attachments/assets/61a0b7f1-47b0-469d-8323-1bcaeb87942b" />
