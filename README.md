@@ -1,6 +1,6 @@
 <div align="center">
   
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=𐙚&color=4b183b&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𐙚&color=4b183b&style=flat" alt="profile views" />
 
 ### ${\color{#25305b} \text{𝖑𝖎𝖓𝓴𝖘}}$
 
