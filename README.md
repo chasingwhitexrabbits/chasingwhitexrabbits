@@ -10,3 +10,13 @@
   <td align="center">${\color{#2b758a} ꒰১ \space 𝖌𝖚𝖓𝖘 \space ໒꒱}$</td>
 </tr>
  </td> </tr> </table>
+
+<img width="500" height="500" alt="download__18_-removebg-preview" src="https://github.com/user-attachments/assets/6890ebbf-ef0c-404b-bd46-55eb8a274dba" />
+
+<img width="513" height="486" alt="download__19_-removebg-preview" src="https://github.com/user-attachments/assets/09b71179-6d9d-42b6-a65a-2d48249dd137" />
+
+<img width="500" height="500" alt="doii-removebg-preview" src="https://github.com/user-attachments/assets/f21ea836-328a-4a8d-8887-3e0cfbdb8685" />
+
+
+
+ 
