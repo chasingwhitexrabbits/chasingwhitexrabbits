@@ -2,6 +2,8 @@
   
 <img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
 
+${\space}$
+
  <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𐙚&color=461e1e&style=flat" alt="profile views" />
 
 <table>
