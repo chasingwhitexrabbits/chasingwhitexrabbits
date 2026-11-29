@@ -1,8 +1,8 @@
 <div align="center">
   
-<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
-<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
-<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
 
 ${\space}$
 
@@ -35,7 +35,7 @@ ${\space}$
 
 ${\space}$
 
-<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
-<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
-<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
 
