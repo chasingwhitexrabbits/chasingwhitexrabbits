@@ -11,7 +11,7 @@ ${\space}$
   <tr>
     <td align="center" colspan="3">
    ${\color{#461e1e} \space }$    ${\color{#85674f} ᨳ(✚)ഒ \space \space \space}$
-      <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=ᨳ(✚)ഒ&color=461e1e&style=flat" alt="profile views" />
+      <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=ᨳ𝔦𝔢𝔰&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
   <tr>
