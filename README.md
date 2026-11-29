@@ -33,7 +33,6 @@ ${\space}$
   </tr>
 </table>
 
-${\space}$
 
 <img width="50" height="30" alt="bonesflipped" src="https://github.com/user-attachments/assets/61a0b7f1-47b0-469d-8323-1bcaeb87942b" />
 <img width="50" height="30" alt="bonesflipped" src="https://github.com/user-attachments/assets/61a0b7f1-47b0-469d-8323-1bcaeb87942b" />
