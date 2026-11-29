@@ -6,7 +6,7 @@
 
 ${\space}$
 
- <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𐙚&color=461e1e&style=flat" alt="profile views" />
+ <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𐙚anomalies&color=461e1e&style=flat" alt="profile views" />
 
 <table>
   <tr>
