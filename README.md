@@ -16,12 +16,12 @@ ${\space}$
       </a>
     </td>
     <td align="center" width="170">
-      <a href="https://kiribaku.atabook.org/">
+      <a href="https://github.com/whatsahearrt">
         <img src="https://github.com/user-attachments/assets/a312138a-8902-4d8b-b387-30e27d00088c" width="150" height="150" alt="atabuforkk" />
       </a>
     </td>
     <td align="center" width="130">
-      <a href="https://guns.lol/rottique">
+      <a href="https://kiribaku.atabook.org/">
         <img src="https://github.com/user-attachments/assets/e548e0e6-c71a-43f2-88f3-1ccdab1cc723" width="90" height="200" alt="guns" />
       </a>
     </td>
@@ -29,7 +29,7 @@ ${\space}$
   <tr>
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖑𝖔𝖛𝖊𝖒𝖆𝖎𝖑 \space ໒꒱}$</td>
     <td align="center">${\color{#85674f} ۶ৎ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ۶ৎ}$</td>
-    <td align="center">${\color{#461e1e} ꒰১ \space 𝖌𝖚𝖓𝖘 \space ໒꒱}$</td>
+    <td align="center">${\color{#461e1e} ꒰১ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ໒꒱}$</td>
   </tr>
 </table>
 
