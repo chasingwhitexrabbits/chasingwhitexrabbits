@@ -28,7 +28,7 @@ ${\space}$
   </tr>
   <tr>
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖑𝖔𝖛𝖊𝖒𝖆𝖎𝖑 \space ໒꒱}$</td>
-    <td align="center">${\color{#85674f} ۶ৎ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ۶ৎ}$</td>
+    <td align="center">${\color{#85674f} ۶ৎ \space 𝖒𝖆𝖎𝖓 \space ۶ৎ}$</td>
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ໒꒱}$</td>
   </tr>
 </table>
