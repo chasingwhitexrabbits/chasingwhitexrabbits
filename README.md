@@ -39,3 +39,5 @@ ${\space}$
 <img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
 <img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
 
+<img width="50" height="30" alt="bones" src="https://github.com/user-attachments/assets/349fcdfb-981e-47a7-9a6c-9f75151d61eb" />
+
