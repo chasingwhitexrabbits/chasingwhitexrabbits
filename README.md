@@ -30,3 +30,7 @@ ${\space}$
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖌𝖚𝖓𝖘 \space ໒꒱}$</td>
   </tr>
 </table>
+
+${\space}$
+
+<img width="50" height="25" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
