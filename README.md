@@ -1,3 +1,6 @@
+<img src="https://komarev.com/ghpvc/?username=eh&label=ᖳᖰ&color=3f0732&style=flat" alt="miik" />
+</p>
+
 ### ${\color{#25305b} \text{𝖑𝖎𝖓𝓴𝖘}}$
 
 <table> <tr> <td align="center" width="140"> <a href="https://acidbatz.carrd.co/"> <img src="https://github.com/user-attachments/assets/1f45d438-feb6-4cf5-825c-f07a14d65b73" width="100" height="190" alt="listo" /> </a> </td> <td align="center" width="170"> <a href="https://kiribaku.atabook.org/"> <img src="https://github.com/user-attachments/assets/50ab8fc0-0979-4220-b414-a247867daed4" width="150" height="150" alt="atabuforkk" /> </a> </td> <td align="center" width="130"> <a href="https://guns.lol/rottique"> <img src="https://github.com/user-attachments/assets/6d2d3103-7cee-4ed0-b6e0-3480d97a9700" width="90" height="200" alt="guns" /> </a> </td> </tr> <tr> <td align="center">
