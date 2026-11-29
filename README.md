@@ -38,8 +38,8 @@ ${\space}$
 <table align="center">
   <tr>
     <td align="center">
-      <h2>꒰ა ♡ 𝖒𝖞 𝖑𝖎𝖓𝖐𝖘 ♡ ໒꒱</h2>
-      <sub>────────── ⋆｡°✩°｡⋆ ──────────</sub>
+      ᨳ(✚)ഒ
+      <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=𝔩𝔦𝔢𝔰&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
 </table>
@@ -68,6 +68,11 @@ ${\space}$
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ໒꒱}$</td>
   </tr>
 </table>
+
+
+
+
+
 
 
 
