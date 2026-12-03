@@ -10,7 +10,7 @@ ${\space}$
 <table align="center">
   <tr>
     <td align="center" colspan="3">
-   ${\color{#461e1e} \space }$    ${\color{#85674f} ᨳ(//✚ \space . \space \space < )}$    
+   ${\color{#bfb29f} ᨳ}$ ${\color{#85674f} (//}$ ${\color{#461e1e} ✚ \space}$ ${\color{#85674f} . \space \space <)}$ ${\color{#bfb29f} \space \space ⋮ \space}$    
       <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=✃&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
@@ -33,10 +33,19 @@ ${\space}$
   </tr>
   <tr>
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖑𝖔𝖛𝖊𝖒𝖆𝖎𝖑 \space ໒꒱}$</td>
-    <td align="center">${\color{#85674f} ۶ৎ \space 𝖒𝖆𝖎𝖓 \space ۶ৎ}$</td>
+    <td align="center">${\color{#5b3a33} ۶ৎ \space 𝖒𝖆𝖎𝖓 \space ۶ৎ}$</td>
     <td align="center">${\color{#461e1e} ꒰১ \space 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 \space ໒꒱}$</td>
   </tr>
 </table>
+
+
+${\space}$
+
+
+<img width="50" height="30" alt="bonesflipped" src="https://github.com/user-attachments/assets/61a0b7f1-47b0-469d-8323-1bcaeb87942b" />
+<img width="50" height="30" alt="ׄ________𝚛𝚘𝖈𝔨𝗌𝚒𝔷___________-removebg-preview (1)" src="https://github.com/user-attachments/assets/89543798-4cf2-4279-93d4-1fdb42816338" /> 
+<img width="50" height="30" alt="bonesflipped" src="https://github.com/user-attachments/assets/61a0b7f1-47b0-469d-8323-1bcaeb87942b" />
+
 
 
 ${\space}$
